@@ -43,8 +43,8 @@ function Navbar() {
 
         {/* Resume button */}
         <a
-          href="/resume.pdf"
-          download
+         href={`${import.meta.env.BASE_URL}resume.pdf`}
+                download="Roshan_Patil_Resume.pdf"
           className="hidden items-center gap-2 rounded-lg bg-[#3978f6] px-4 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#2865df] lg:flex"
         >
           Resume <ArrowUpRight size={15} />
