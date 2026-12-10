@@ -87,7 +87,7 @@ const Hero = () => {
               </a>
 
               <a
-                href="/resume.pdf"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
                 download="Roshan_Patil_Resume.pdf"
                 className="inline-flex items-center gap-2 rounded-xl border border-white/15 px-6 py-3 text-sm font-semibold text-slate-200 transition hover:border-blue-400 hover:text-blue-300"
               >
@@ -119,7 +119,7 @@ const Hero = () => {
     <div className="relative aspect-square overflow-hidden rounded-full border-4 border-white/10 bg-slate-900 shadow-2xl shadow-blue-950/50">
 
       <img
-        src="/profile.webp"
+       src={`${import.meta.env.BASE_URL}profile.webp`}
         alt="Professional portrait of Roshan Kishor Patil"
         className="h-full w-full rounded-full object-cover object-top"
       />

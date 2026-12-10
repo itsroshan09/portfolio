@@ -3,7 +3,7 @@
 
 A personal developer portfolio showcasing my technical skills, software development projects, experience, education, and achievements.
 
-🌐 **Live Portfolio:** Coming Soon
+🌐 **Live Portfolio:** https://itsroshan09.github.io/portfolio/
 
 ---
 
