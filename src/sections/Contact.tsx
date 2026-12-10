@@ -4,6 +4,7 @@ import {
   MapPin,
   GitBranch,
   ArrowUpRight,
+  BriefcaseBusiness
 } from 'lucide-react'
 
 function Contact() {
@@ -95,7 +96,24 @@ function Contact() {
 
                 <ArrowUpRight size={16} className="text-slate-500" />
               </a>
+<a
+  href="https://www.linkedin.com/in/roshan-patil-dev/"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-blue-400/40 hover:bg-white/[0.06]"
+>
+  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400">
+    <BriefcaseBusiness size={20} />
+  </div>
 
+  <div>
+     <p className="text-xs text-slate-500">LinkedIn</p>
+    
+     <p className="text-sm font-medium text-white">
+                   linkedin.com/in/roshan-patil-dev
+                  </p>
+  </div>
+</a>
               <div className="flex items-center gap-4 rounded-xl border border-white/10 bg-[#090e19]/50 p-4">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400">
                   <MapPin size={20} />
