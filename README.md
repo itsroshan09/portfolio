@@ -1,75 +1,167 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Roshan Kishor Patil | Developer Portfolio
 
-Currently, two official plugins are available:
+A personal developer portfolio showcasing my technical skills, software development projects, experience, education, and achievements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Portfolio:** Coming Soon
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About Me
 
-## Expanding the ESLint configuration
+I am a Computer Engineering student and aspiring Java Backend & Full-Stack Developer passionate about building reliable software systems and practical applications.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+My primary interests include backend development, REST API design, database management, application security, and modern frontend development.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+I enjoy solving problems, learning new technologies, and turning ideas into working software.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Languages
+- Java
+- JavaScript
+- TypeScript
+- Python
+- SQL
+- C / C++
 
-```
+### Backend Development
+- Java 21
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- Spring Security
+- JWT Authentication
+- REST APIs
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### Frontend Development
+- React
+- TypeScript
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Bootstrap
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Databases
+- PostgreSQL
+- MySQL
+- SQLite
+- Firebase
+- Flyway
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Tools & Testing
+- Git & GitHub
+- Maven
+- Docker
+- GitHub Actions
+- Postman
+- JUnit 5
+- Mockito
+- VS Code
+- IntelliJ IDEA
 
-```
+## Featured Projects
+
+### 1. DevOpsHub – Engineering Incident Management Platform
+
+A full-stack incident management application designed to manage engineering incidents, assignments, investigation updates, and resolution workflows.
+
+**Technologies:** Java 21, Spring Boot, Spring Security, JWT, React, TypeScript, PostgreSQL, Flyway, JUnit 5, Docker.
+
+- Developed REST APIs for incident and service management.
+- Implemented JWT-based authentication and role-based access control.
+- Built incident lifecycle management with severity, assignment, and status tracking.
+- Added investigation updates and audit history.
+- Implemented database migrations and automated tests.
+
+**Links:**
+- [Source Code](https://github.com/itsroshan09/DevOpsHub)
+- [Live Demo](https://devopshub-seven.vercel.app/dashboard)
+
+### 2. DisasterVision AI
+
+A collaborative disaster assessment project focused on using satellite imagery and AI-assisted analysis for disaster damage assessment.
+
+**Technologies:** React, TypeScript, JavaScript, Python, FastAPI.
+
+- Contributed to frontend components and application workflows.
+- Collaborated on requirements and architecture.
+- Worked as part of a four-member project team under IEEE IAMPro'26.
+
+**Links:**
+- [Source Code](https://github.com/itsroshan09/disastervision)
+
+### 3. CollegePro – College Management System
+
+A web-based college management application developed during industrial training.
+
+**Technologies:** Python, Django, MySQL, HTML, CSS, Bootstrap, JavaScript.
+
+- Implemented CRUD operations and application workflows.
+- Integrated MySQL database functionality.
+- Worked on frontend and backend integration.
+
+**Links:**
+- [Source Code](https://github.com/itsroshan09/collegepro)
+- [Live Demo](https://roshan09.pythonanywhere.com/)
+
+### 4. Clonus – Digital Health Twin Prototype
+
+A Django-based prototype exploring digital health twin concepts.
+
+**Technologies:** Python, Django, HTML, CSS.
+
+**Links:**
+- [Source Code](https://github.com/itsroshan09/clonus)
+
+## Experience
+
+### IEEE Computer Society Bangalore Chapter
+**Project Intern – IAMPro'26** | April 2026 – July 2026
+
+- Contributed to the DisasterVision AI project.
+- Developed frontend components and workflows using React and TypeScript.
+- Collaborated on requirements and application architecture.
+
+### Sumago Infotech Pvt. Ltd.
+**Web Developer Trainee** | June 2023 – July 2023
+
+- Worked on CollegePro, a college management web application.
+- Developed features using Django, HTML, CSS, Bootstrap, and JavaScript.
+- Worked with MySQL integration and application debugging.
+
+## Education
+
+| Qualification | Institution | Score |
+|---|---|---|
+| B.E. Computer Engineering | MMIT Pune, SPPU | CGPA: 9.28/10 |
+| Diploma in Computer Engineering | Government Polytechnic Jalgaon, MSBTE | 87.89% |
+| SSC | Pratap Vidya Mandir, Chopda | 96% |
+
+## Achievements
+
+- 🥈 Second Place – CodeZila Hackathon, VIT Pune.
+- 🏆 Best Team Award – CodeVerse 24-Hour Hackathon, VIT Pune.
+- 🏆 Best Performing Team at MMIT – IEEEXtreme 19.0.
+
+## Connect With Me
+
+- **GitHub:** [github.com/itsroshan09](https://github.com/itsroshan09)
+- **Email:** [patilroshankishor@gmail.com](mailto:patilroshankishor@gmail.com)
+- **LinkedIn:** Add your LinkedIn profile URL.
+
+---
+
+## Built With
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
+
+---
+
+⭐ Thank you for visiting my portfolio repository!
