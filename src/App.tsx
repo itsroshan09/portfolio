@@ -9,6 +9,7 @@ import Experience from './sections/Experience'
 import Education from './sections/Education'
 import Achievements from './sections/Achievements'
 import GitHubRepos from './sections/GitHubRepos'
+import Certifications from './sections/Certifications'
 import Contact from './sections/Contact'
 
 function App() {
@@ -19,11 +20,12 @@ function App() {
       <main>
         <Hero />
         <About />
-        <Skills />
         <Projects />
+        <Skills />
         <Experience />
-        <Education />
         <Achievements />
+        <Certifications />
+        <Education />
         <GitHubRepos />
         <Contact />
       </main>

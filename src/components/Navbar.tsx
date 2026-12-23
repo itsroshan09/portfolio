@@ -5,10 +5,13 @@ import { Menu, X, ArrowUpRight } from 'lucide-react'
 const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
   { label: 'Achievements', href: '#achievements' },
+  { label: 'Certifications', href: '#certifications' },
+  { label: 'Education', href: '#education' },
+  { label: 'GitHub', href: '#github' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -29,7 +32,7 @@ function Navbar() {
         </a>
 
         {/* Desktop navigation */}
-        <div className="hidden items-center gap-7 lg:flex">
+        <div className="hidden items-center gap-4 xl:flex">
           {navLinks.map((link) => (
             <a
               key={link.label}
@@ -45,7 +48,7 @@ function Navbar() {
         <a
          href={`${import.meta.env.BASE_URL}resume.pdf`}
                 download="Roshan_Patil_Resume.pdf"
-          className="hidden items-center gap-2 rounded-lg bg-[#3978f6] px-4 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#2865df] lg:flex"
+          className="hidden items-center gap-2 rounded-lg bg-[#3978f6] px-4 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#2865df] xl:flex"
         >
           Resume <ArrowUpRight size={15} />
         </a>
@@ -53,7 +56,7 @@ function Navbar() {
         {/* Mobile menu button */}
         <button
           onClick={() => setMenuOpen(!menuOpen)}
-          className="rounded-lg border border-white/10 p-2 text-white lg:hidden"
+          className="rounded-lg border border-white/10 p-2 text-white xl:hidden"
           aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
           aria-expanded={menuOpen}
           aria-controls="mobile-navigation"
@@ -66,7 +69,7 @@ function Navbar() {
       {menuOpen && (
         <div
           id="mobile-navigation"
-          className="border-t border-white/[0.06] bg-[#0c1321] px-6 py-5 lg:hidden"
+          className="border-t border-white/[0.06] max-h-[calc(100dvh-76px)] overflow-y-auto bg-[#0c1321] px-6 py-5 xl:hidden"
         >
           <div className="container flex flex-col gap-5">
             {navLinks.map((link) => (
@@ -81,7 +84,7 @@ function Navbar() {
             ))}
 
             <a
-              href="/resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               download
               onClick={() => setMenuOpen(false)}
               className="flex items-center justify-center gap-2 rounded-lg bg-[#3978f6] px-4 py-3 text-sm font-semibold text-white"

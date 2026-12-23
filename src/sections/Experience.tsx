@@ -2,6 +2,16 @@ import { BriefcaseBusiness } from 'lucide-react'
 
 const experiences = [
   {
+    role: 'SIGHT Secretary',
+    company: 'IEEE Pune Section SIGHT Chapter',
+    period: 'Feb 2026 – Present',
+    type: 'IEEE Volunteer Leadership',
+    description:
+      'Volunteer leadership role as Secretary of the IEEE Pune Section Special Interest Group on Humanitarian Technology (SIGHT) Chapter.',
+    contributions: [],
+    technologies: [],
+  },
+  {
     role: 'Project Intern – IAMPro’26',
     company: 'IEEE Computer Society Bangalore Chapter',
     period: 'Apr 2026 – Jul 2026',
@@ -15,6 +25,26 @@ const experiences = [
       'Participated in collaborative development under industry mentorship.',
     ],
     technologies: ['React', 'TypeScript', 'JavaScript', 'Python', 'FastAPI', 'Git'],
+  },
+  {
+    role: 'Java Full Stack Developer Intern',
+    company: 'EduSkills Foundation',
+    period: 'Jan 2026 – Mar 2026',
+    type: 'Remote Internship',
+    description:
+      'Completed a remote internship focused on Java full-stack development.',
+    contributions: [],
+    technologies: ['Java', 'JavaServer Pages (JSP)'],
+  },
+  {
+    role: 'Cloud Game Development',
+    company: 'Amazon Web Services (AWS)',
+    period: 'Oct 2025 – Dec 2025',
+    type: 'Remote Internship / Training',
+    description:
+      'Completed a remote learning experience focused on cloud game development with AWS.',
+    contributions: [],
+    technologies: ['AWS', 'Cloud Game Development'],
   },
   {
     role: 'Web Developer Trainee',
@@ -45,8 +75,8 @@ function Experience() {
             Learning by building with teams.
           </h2>
           <p className="mt-4 leading-7 text-slate-400">
-            My practical experience through collaborative projects and
-            industrial training.
+            My practical experience through internships, collaborative projects,
+            open-source contribution, volunteer leadership and industrial training.
           </p>
         </div>
 
@@ -85,28 +115,32 @@ function Experience() {
                   {experience.description}
                 </p>
 
-                <ul className="mt-5 space-y-3">
-                  {experience.contributions.map((item) => (
-                    <li
-                      key={item}
-                      className="flex gap-3 text-sm leading-6 text-slate-400"
-                    >
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400" />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
+                {experience.contributions.length > 0 && (
+                  <ul className="mt-5 space-y-3">
+                    {experience.contributions.map((item) => (
+                      <li
+                        key={item}
+                        className="flex gap-3 text-sm leading-6 text-slate-400"
+                      >
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-blue-400" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
-                <div className="mt-6 flex flex-wrap gap-2">
-                  {experience.technologies.map((tech) => (
-                    <span
-                      key={tech}
-                      className="rounded-md border border-white/10 px-2.5 py-1.5 text-xs text-slate-400"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
+                {experience.technologies.length > 0 && (
+                  <div className="mt-6 flex flex-wrap gap-2">
+                    {experience.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="rounded-md border border-white/10 px-2.5 py-1.5 text-xs text-slate-400"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </article>
           ))}

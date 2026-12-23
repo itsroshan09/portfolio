@@ -12,7 +12,7 @@ const principles = [
     icon: Database,
     title: 'Reliable data management',
     description:
-      'Working with relational databases, data modelling, JPA and database migration workflows.',
+      'Working with relational databases, data modelling, JDBC, transactions, schema evolution and database migration workflows.',
   },
   {
     icon: Layers3,
@@ -40,17 +40,10 @@ function About() {
             Engineering with purpose.
           </h2>
           <p className="mt-5 leading-8 text-slate-400">
-            I'm a Computer Engineering student who enjoys turning ideas into
-            practical software. My primary focus is Java backend development
-            with Spring Boot, REST APIs, authentication and relational
-            databases. I also work with React and TypeScript to build
-            full-stack applications.
-          </p>
-          <p className="mt-4 leading-8 text-slate-400">
-            I value understanding how systems work, writing maintainable code
-            and improving through implementation. I enjoy solving problems
-            across the application stack—from database design and backend
-            logic to user-facing workflows.
+            I'm a final-year Computer Engineering student at MMIT, Pune.
+            My work on DBVerse focuses on branch merging, schema evolution,
+            performance engineering and reliability. I enjoy translating system
+            requirements into maintainable, tested software.
           </p>
         </div>
 

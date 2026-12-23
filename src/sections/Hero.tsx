@@ -33,9 +33,9 @@ const Hero = () => {
             </p>
 
             <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Building reliable software,
+              Roshan
               <span className="block bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent">
-                one system at a time.
+                Kishor Patil
               </span>
             </h1>
 
@@ -44,10 +44,9 @@ const Hero = () => {
             </h2>
 
             <p className="mt-3 max-w-xl text-sm leading-7 text-slate-400 sm:text-base">
-              Computer Engineering student passionate about building
-              reliable backend systems and full-stack applications.
-              I work with Java, Spring Boot, REST APIs, relational
-              databases, and modern frontend technologies.
+              Building reliable backend systems, database engineering tools and
+              full-stack applications with a focus on performance, security and
+              software quality.
             </p>
 
             {/* Location */}
