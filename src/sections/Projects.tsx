@@ -61,6 +61,11 @@ const featuredProjects: FeaturedProject[] = [
       { label: 'Spring Boot + Spring Security', connector: '↓ JPA' },
       { label: 'PostgreSQL + Flyway' },
     ],
+    metrics: [
+      { value: '177', label: 'Passing tests' },
+      { value: 'Live', label: 'Frontend demo' },
+    ],
+    metricsNote: 'Reported test count; see the repository for current CI results.',
   },
   {
     name: 'DBVerse',

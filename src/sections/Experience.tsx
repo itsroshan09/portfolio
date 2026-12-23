@@ -7,7 +7,7 @@ const experiences = [
     period: 'Feb 2026 – Present',
     type: 'IEEE Volunteer Leadership',
     description:
-      'Serving as SIGHT Secretary in the IEEE Pune Section SIGHT Chapter.',
+      'Volunteer leadership role as Secretary of the IEEE Pune Section Special Interest Group on Humanitarian Technology (SIGHT) Chapter.',
     contributions: [],
     technologies: [],
   },

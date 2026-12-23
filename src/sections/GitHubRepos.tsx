@@ -28,8 +28,22 @@ const teamRepository = {
   language: 'Java',
 }
 
+const preferredRepos = ['devopshub', 'disastervision', 'collegepro', 'clonus', 'qrattendance', 'food-delivery-data-analysis', 'apnageet']
+const descriptions: Record<string, string> = {
+  devopshub: 'Incident management platform built with Spring Boot and React.',
+  disastervision: 'Satellite imagery disaster assessment team project.',
+  collegepro: 'College management web application built with Django.',
+  clonus: 'Digital health twin prototype.',
+}
+const describe = (repo: GitHubRepo) => repo.description?.trim() || descriptions[repo.name.toLowerCase()] || ''
+const rank = (repo: GitHubRepo) => {
+  const index = preferredRepos.indexOf(repo.name.toLowerCase())
+  return index < 0 ? preferredRepos.length : index
+}
+
 function GitHubRepos() {
   const [repos, setRepos] = useState<GitHubRepo[]>([])
+  const [showAll, setShowAll] = useState(false)
   const [search, setSearch] = useState('')
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
@@ -53,7 +67,7 @@ function GitHubRepos() {
 
         const data: GitHubRepo[] = await response.json()
 
-        setRepos(data.filter((repo) => !repo.fork))
+        setRepos(data.filter((repo) => !repo.fork).sort((a, b) => rank(a) - rank(b)))
       } catch (err) {
         if (err instanceof Error && err.name !== 'AbortError') {
           setError(err.message)
@@ -78,7 +92,7 @@ function GitHubRepos() {
     return repos.filter((repo) =>
       [
         repo.name,
-        repo.description ?? '',
+        describe(repo),
         repo.language ?? '',
       ]
         .join(' ')
@@ -86,6 +100,9 @@ function GitHubRepos() {
         .includes(query),
     )
   }, [repos, search])
+
+  const expanded = showAll || Boolean(search.trim())
+  const visibleRepos = expanded ? filteredRepos : filteredRepos.slice(0, 7)
 
   const teamRepoMatches = [
     teamRepository.name,
@@ -196,11 +213,11 @@ function GitHubRepos() {
         {!loading && !error && filteredRepos.length > 0 && (
           <>
             <p className="mb-5 text-xs text-slate-500">
-              Showing {filteredRepos.length} personal public repositories
+              Showing {visibleRepos.length} of {filteredRepos.length} matching personal public repositories
             </p>
 
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
-              {filteredRepos.map((repo) => (
+              {visibleRepos.map((repo) => (
                 <article
                   key={repo.id}
                   className="flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition hover:-translate-y-1 hover:border-blue-400/30"
@@ -229,7 +246,7 @@ function GitHubRepos() {
                   </a>
 
                   <p className="mb-5 flex-1 text-sm leading-6 text-slate-400">
-                    {repo.description || 'No description provided.'}
+                    {describe(repo) || 'Explore the repository on GitHub for source code and details.'}
                   </p>
 
                   <div className="flex flex-wrap items-center gap-4 border-t border-white/10 pt-4 text-xs text-slate-500">
@@ -253,6 +270,16 @@ function GitHubRepos() {
                 </article>
               ))}
             </div>
+            {!search.trim() && filteredRepos.length > 7 && (
+              <button
+                type="button"
+                aria-expanded={showAll}
+                onClick={() => setShowAll((value) => !value)}
+                className="mt-6 rounded-lg border border-white/15 px-5 py-3 text-sm font-medium text-white hover:border-blue-400/50"
+              >
+                {showAll ? 'Show fewer repositories' : 'View all repositories'}
+              </button>
+            )}
           </>
         )}
       </div>
