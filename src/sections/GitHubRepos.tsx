@@ -19,6 +19,15 @@ interface GitHubRepo {
   fork: boolean
 }
 
+const teamRepository = {
+  name: 'DBVerse-CLI',
+  owner: 'BaranguleSHAMBHU',
+  description:
+    'Git-inspired database version control for PostgreSQL. Team project with row history, schema evolution, branch merging and recovery.',
+  url: 'https://github.com/BaranguleSHAMBHU/DBVerse-CLI',
+  language: 'Java',
+}
+
 function GitHubRepos() {
   const [repos, setRepos] = useState<GitHubRepo[]>([])
   const [search, setSearch] = useState('')
@@ -78,6 +87,13 @@ function GitHubRepos() {
     )
   }, [repos, search])
 
+  const teamRepoMatches = [
+    teamRepository.name,
+    teamRepository.owner,
+    teamRepository.description,
+    teamRepository.language,
+  ].join(' ').toLowerCase().includes(search.trim().toLowerCase())
+
   return (
     <section id="github" className="section-padding scroll-mt-20">
       <div className="container">
@@ -92,8 +108,8 @@ function GitHubRepos() {
             </h2>
 
             <p className="mt-4 leading-7 text-slate-400">
-              Explore my public repositories, experiments and development
-              work directly from GitHub.
+              Explore my public repositories, team projects and experiments
+              directly from GitHub.
             </p>
           </div>
 
@@ -119,6 +135,38 @@ function GitHubRepos() {
           />
         </div>
 
+        {teamRepoMatches && (
+          <div className="mb-7">
+            <h3 className="mb-3 text-sm font-semibold text-slate-300">
+              Team repository
+            </h3>
+            <article className="rounded-2xl border border-blue-400/20 bg-blue-400/[0.04] p-5">
+              <div className="mb-3 flex items-center justify-between gap-3">
+                <a
+                  href={teamRepository.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 font-semibold text-white transition hover:text-blue-400"
+                >
+                  <GitBranch size={20} className="shrink-0 text-blue-400" />
+                  {teamRepository.name}
+                  <ExternalLink size={15} className="text-slate-500" />
+                </a>
+                <span className="flex shrink-0 items-center gap-1.5 text-xs text-slate-400">
+                  <Code2 size={14} />
+                  {teamRepository.language}
+                </span>
+              </div>
+              <p className="mb-2 text-xs text-slate-500">
+                {teamRepository.owner} · Team project
+              </p>
+              <p className="text-sm leading-6 text-slate-400">
+                {teamRepository.description}
+              </p>
+            </article>
+          </div>
+        )}
+
         {loading && (
           <p className="py-10 text-center text-sm text-slate-400">
             Loading public repositories...
@@ -141,14 +189,14 @@ function GitHubRepos() {
 
         {!loading && !error && filteredRepos.length === 0 && (
           <p className="py-10 text-center text-sm text-slate-400">
-            No matching repositories found.
+            No matching personal repositories found.
           </p>
         )}
 
         {!loading && !error && filteredRepos.length > 0 && (
           <>
             <p className="mb-5 text-xs text-slate-500">
-              Showing {filteredRepos.length} public repositories
+              Showing {filteredRepos.length} personal public repositories
             </p>
 
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">

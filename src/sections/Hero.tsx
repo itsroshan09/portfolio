@@ -47,7 +47,9 @@ const Hero = () => {
               Computer Engineering student passionate about building
               reliable backend systems and full-stack applications.
               I work with Java, Spring Boot, REST APIs, relational
-              databases, and modern frontend technologies.
+              databases, and modern frontend technologies. My projects
+              include DevOpsHub, an incident management platform, and DBVerse,
+              a Git-inspired database version control system for PostgreSQL.
             </p>
 
             {/* Location */}
